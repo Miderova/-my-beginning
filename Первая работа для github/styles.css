@@ -1,0 +1,83 @@
+body{
+    background-color: rgb(177, 233, 255);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.header{
+    text-align: center;
+}
+
+.Avatar{
+    width: 300px;
+    height: 300px;
+}
+
+.header_title {
+    font-size: 30px;
+}
+
+.header_subtitle {
+    color: rgb(226, 91, 91);
+}
+
+main{
+    border: 1px solid rgb(38, 160, 113);
+    text-align: center;
+}
+.skills ol {
+list-style: none;
+}
+.Vkladka{
+    width: 250px;
+    height: 250px;
+}
+.hr{
+    width: 50%;
+    height: 3px;
+    background-color: #16397a;
+}
+.video{
+    width: 800px;
+    height: 490px;
+}
+
+.edit_table{
+    border-collapse: collapse;
+    width: 100%;
+}
+.edit_table th,
+.edit_table td{
+    border: 1px solid black;
+    padding: 10px;
+}
+.quote{
+    font-size: 32px;
+}
+
+.form{
+    width: 600;
+    margin: 0 auto;
+}
+
+.form_control{
+    width: 100%;
+}
+
+.contol-text{
+width: 70%;
+}
+
+.form_brn{
+    display: block;
+    margin: 0 auto;
+}
+
+footer{
+    width: 100%;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+}
+.contacts_link{
+text-decoration: none;
+color: black;
+}
